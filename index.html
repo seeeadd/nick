@@ -7,103 +7,263 @@
     <meta name="description" content="Learn how I made over $24,000 last month with TikTok Shop while working full-time in the military - and how I've helped others generate $21 million in sales.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
+    <!-- Floating Background Elements -->
+    <div class="background-decoration">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
     <!-- SECTION 1: HERO WITH VSL -->
     <section id="hero" class="hero-section">
+        <div class="hero-glow"></div>
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-headline">Let Me Show You How to Build a Profitable TikTok Shop Business</h1>
+                <!-- Floating Badge -->
+                <div class="hero-badge">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 1L10.5 6L16 7L12 11L13 16L8 13.5L3 16L4 11L0 7L5.5 6L8 1Z" fill="currentColor"/>
+                    </svg>
+                    <span>BLACK FRIDAY EXCLUSIVE</span>
+                </div>
+
+                <h1 class="hero-headline">Let Me Show You How to Build a <span class="highlight-gradient">Profitable TikTok Shop Business</span></h1>
                 <h2 class="hero-subheadline">(Even If You're Working Full-Time and Have Zero Followers)</h2>
                 <p class="hero-subtext">If you don't 10x your investment, I'll personally work with you until you do.</p>
 
                 <!-- Video Player -->
                 <div class="video-container">
-                    <div class="video-placeholder">
-                        <div class="video-play-button">▶</div>
-                        <p>VSL Video Placeholder</p>
-                        <p class="video-note">Nick's story: military life → Vegas moment → $59K first month → teaching family → community wins</p>
+                    <div class="video-wrapper">
+                        <div class="video-glow"></div>
+                        <div class="video-frame">
+                            <div class="video-overlay">
+                                <button class="video-play-btn">
+                                    <svg class="play-icon" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="32" cy="32" r="32" fill="rgba(0, 222, 208, 0.2)"/>
+                                        <circle cx="32" cy="32" r="28" fill="rgba(0, 222, 208, 0.3)"/>
+                                        <path d="M26 20L44 32L26 44V20Z" fill="white"/>
+                                    </svg>
+                                </button>
+                                <div class="video-duration">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="8" cy="8" r="7" stroke="white" stroke-width="1.5"/>
+                                        <path d="M8 4V8L11 11" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                    <span>5:23 - Watch Nick's Story</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <a href="#pricing" class="cta-button primary-cta">GIVE ME ACCESS - BLACK FRIDAY ONLY</a>
+                <a href="#pricing" class="cta-button primary-cta">
+                    <span>GIVE ME ACCESS - BLACK FRIDAY ONLY</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+
+                <!-- Trust Indicators -->
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 1L12.5 7.5L19 8.5L14.5 13L16 19.5L10 16L4 19.5L5.5 13L1 8.5L7.5 7.5L10 1Z" fill="#FFD700"/>
+                        </svg>
+                        <span>400+ Active Students</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2L3 6V10C3 14.5 6 18 10 18C14 18 17 14.5 17 10V6L10 2Z" stroke="#00DED0" stroke-width="1.5" fill="none"/>
+                            <path d="M7 10L9 12L13 8" stroke="#00DED0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>10x Money-Back Guarantee</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="8" stroke="#FF1B6B" stroke-width="1.5" fill="none"/>
+                            <path d="M10 6V10L13 13" stroke="#FF1B6B" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>Offer Ends in 72 Hours</span>
+                    </div>
+                </div>
             </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
         </div>
     </section>
 
     <!-- SECTION 2: SOCIAL PROOF STATS -->
     <section id="social-proof" class="stats-section">
+        <div class="section-divider top">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L60 10C120 20 240 40 360 46.7C480 53 600 47 720 43.3C840 40 960 40 1080 46.7C1200 53 1320 67 1380 73.3L1440 80V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0V0Z" fill="currentColor"/>
+            </svg>
+        </div>
+
         <div class="container">
             <div class="section-header">
+                <div class="section-tag">
+                    <span>REAL RESULTS</span>
+                </div>
                 <h2 class="section-title">$21 Million in Tracked Sales From People I've Taught</h2>
                 <p class="section-subtitle">Most of Them Started With Less Than 1,000 Followers</p>
                 <p class="section-description">These are regular people who took this exact system I'm about to show you. Some of them are still working full-time jobs. Some are military like me. Stay-at-home moms. Teachers. People who literally just needed something that actually worked.</p>
             </div>
 
             <div class="stats-grid">
-                <div class="stat-card">
-                    <div class="stat-number">$21M+</div>
+                <div class="stat-card" data-count="21">
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="28" width="8" height="16" rx="2" fill="url(#gradient1)"/>
+                            <rect x="20" y="20" width="8" height="24" rx="2" fill="url(#gradient1)"/>
+                            <rect x="32" y="12" width="8" height="32" rx="2" fill="url(#gradient1)"/>
+                            <defs>
+                                <linearGradient id="gradient1" x1="24" y1="12" x2="24" y2="44" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="stat-number">$<span class="counter">21</span>M+</div>
                     <div class="stat-label">In Sales I've Personally Mentored</div>
                     <div class="stat-support">From People Who Started With Nothing</div>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 95%"></div>
+                    </div>
                 </div>
 
-                <div class="stat-card">
-                    <div class="stat-number">400+</div>
+                <div class="stat-card" data-count="400">
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="14" r="6" stroke="url(#gradient2)" stroke-width="2" fill="none"/>
+                            <circle cx="14" cy="30" r="5" stroke="url(#gradient2)" stroke-width="2" fill="none"/>
+                            <circle cx="34" cy="30" r="5" stroke="url(#gradient2)" stroke-width="2" fill="none"/>
+                            <path d="M24 20V26M18 28L14 30M30 28L34 30" stroke="url(#gradient2)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient2" x1="24" y1="8" x2="24" y2="35" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="stat-number"><span class="counter">400</span>+</div>
                     <div class="stat-label">Active Students</div>
                     <div class="stat-support">Building Real Businesses</div>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 80%"></div>
+                    </div>
                 </div>
 
-                <div class="stat-card">
-                    <div class="stat-number">$88K</div>
+                <div class="stat-card" data-count="88">
+                    <div class="stat-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 4L28 16L40 18L32 26L34 38L24 32L14 38L16 26L8 18L20 16L24 4Z" fill="url(#gradient3)"/>
+                            <defs>
+                                <linearGradient id="gradient3" x1="24" y1="4" x2="24" y2="38" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#FF1B6B"/>
+                                    <stop offset="1" stop-color="#FF6B9D"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="stat-number">$<span class="counter">88</span>K</div>
                     <div class="stat-label">Top Student in One Month</div>
                     <div class="stat-support">Started With 0 Followers</div>
+                    <div class="stat-bar">
+                        <div class="stat-progress" style="width: 100%"></div>
+                    </div>
                 </div>
             </div>
 
             <!-- Results Table -->
-            <div class="results-table-container">
-                <h3 class="table-title">Real Results From Regular People</h3>
-                <table class="results-table">
-                    <thead>
-                        <tr>
-                            <th>Member</th>
-                            <th>Monthly Sales</th>
-                            <th>Started With</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Alyssa</td>
-                            <td>$88,000</td>
-                            <td>0 followers</td>
-                        </tr>
-                        <tr>
-                            <td>Kyle</td>
-                            <td>$110,000 (one live)</td>
-                            <td>Teacher from UK</td>
-                        </tr>
-                        <tr>
-                            <td>Audrey</td>
-                            <td>$28,000</td>
-                            <td>Part-time job</td>
-                        </tr>
-                        <tr>
-                            <td>Sarah</td>
-                            <td>$70,000 (month 3)</td>
-                            <td>Stay-at-home mom</td>
-                        </tr>
-                        <tr>
-                            <td>Marcus</td>
-                            <td>$24,000</td>
-                            <td>Retail worker</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <p class="table-footer">These are regular people who joined this system and generated over $21 million in less than 90 days.</p>
-                <p class="table-emphasis">The crazy part? Most of them had never made money online before this.</p>
+            <div class="results-showcase">
+                <div class="showcase-header">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="20" fill="rgba(0, 222, 208, 0.1)"/>
+                        <path d="M20 10L23 17L30 18L25 23L26 30L20 27L14 30L15 23L10 18L17 17L20 10Z" fill="#00DED0"/>
+                    </svg>
+                    <h3 class="showcase-title">Real Results From Regular People</h3>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <div class="result-avatar">A</div>
+                            <div class="result-info">
+                                <div class="result-name">Alyssa</div>
+                                <div class="result-badge">0 followers → $88K</div>
+                            </div>
+                        </div>
+                        <div class="result-amount">$88,000</div>
+                        <div class="result-label">in one month</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <div class="result-avatar">K</div>
+                            <div class="result-info">
+                                <div class="result-name">Kyle</div>
+                                <div class="result-badge">Teacher from UK</div>
+                            </div>
+                        </div>
+                        <div class="result-amount">$110,000</div>
+                        <div class="result-label">in ONE live stream</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <div class="result-avatar">A</div>
+                            <div class="result-info">
+                                <div class="result-name">Audrey</div>
+                                <div class="result-badge">Part-time job</div>
+                            </div>
+                        </div>
+                        <div class="result-amount">$28,000</div>
+                        <div class="result-label">first month</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <div class="result-avatar">S</div>
+                            <div class="result-info">
+                                <div class="result-name">Sarah</div>
+                                <div class="result-badge">Stay-at-home mom</div>
+                            </div>
+                        </div>
+                        <div class="result-amount">$70,000</div>
+                        <div class="result-label">in month 3</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <div class="result-avatar">M</div>
+                            <div class="result-info">
+                                <div class="result-name">Marcus</div>
+                                <div class="result-badge">Retail worker</div>
+                            </div>
+                        </div>
+                        <div class="result-amount">$24,000</div>
+                        <div class="result-label">consistent monthly</div>
+                    </div>
+                </div>
+
+                <div class="results-footer">
+                    <p class="footer-text">These are regular people who joined this system and generated over <span class="highlight">$21 million</span> in less than 90 days.</p>
+                    <p class="footer-emphasis">The crazy part? Most of them had never made money online before this.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -113,54 +273,128 @@
         <div class="container">
             <div class="story-content">
                 <div class="story-text">
+                    <div class="story-tag">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2L3 6V10C3 14 6 17.5 10 18C14 17.5 17 14 17 10V6L10 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        </svg>
+                        <span>MY STORY</span>
+                    </div>
+
                     <h2 class="section-title">It's Funny Because I Actually Didn't Start Making Money Through TikTok Initially</h2>
 
-                    <p>I actually started with Amazon FBA—for those who know what that is, it's basically where you're building your own product and then selling it on Amazon.</p>
+                    <div class="story-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <p>I actually started with Amazon FBA—for those who know what that is, it's basically where you're building your own product and then selling it on Amazon.</p>
+                                <p>I decided I was going to make a car air freshener.</p>
+                                <p>Ended up spending thousands and thousands of dollars getting this thing running and it ultimately crashed and burned. I spent so much more money than I should have. Went into even more debt than I should have.</p>
+                            </div>
+                        </div>
 
-                    <p>I decided I was going to make a car air freshener.</p>
+                        <div class="callout-box insight">
+                            <div class="callout-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 8V12M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="callout-content">
+                                <div class="callout-label">Key Lesson</div>
+                                <p>What I learned from this is you can always choose the right places to go with a business but the problem is if you put in so much capital and you don't educate yourself prior, you're probably going to end up failing because you don't know what you're doing.</p>
+                            </div>
+                        </div>
 
-                    <p>Ended up spending thousands and thousands of dollars getting this thing running and it ultimately crashed and burned. I spent so much more money than I should have. Went into even more debt than I should have. Ultimately ended up ruining the business because I didn't keep the inventory in stock enough so I ended up crashing and burning the company because of it.</p>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <p>I didn't know what I was doing. Put way too much money in. Ultimately I failed.</p>
+                            </div>
+                        </div>
 
-                    <div class="callout-box">
-                        <p>What I learned from this is you can always choose the right places to go with a business but the problem is if you put in so much capital and you don't educate yourself prior, you're probably going to end up failing because you don't know what you're doing.</p>
+                        <div class="callout-box highlight-box">
+                            <div class="callout-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="callout-content">
+                                <div class="callout-label">The Difference</div>
+                                <p>The nice part about TikTok? You don't have to put nearly any money into it. You can just make money.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-heading">When the Military Stationed Me in San Diego</h3>
+                                <p>I'd been building TikTok accounts just out of fun. Not trying to make money. I didn't really see a way to make money with those accounts anyway.</p>
+                                <p>Then I started scrolling on TikTok and I saw so many different people making so much money on this app just doing TikTok Shop affiliate.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot success"></div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-heading">Started Getting Free Samples Left and Right</h3>
+                                <p>First product I got was magnesium pills. Got these magnesium pills mailed to my house. Started filming these products really really bad. But I just pumped out a ton of videos.</p>
+                                <p>Within the next week I checked the account and I saw I made like $130 that week.</p>
+                            </div>
+                        </div>
+
+                        <div class="callout-box moment">
+                            <div class="callout-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3 13H5L7 7L11 17L13 11L15 13H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="callout-content">
+                                <div class="callout-label">The Moment Everything Changed</div>
+                                <p>I was like... off of magnesium pills that I got off of TikTok for free? I was like this is not real. Like there's no way this is happening.</p>
+                            </div>
+                        </div>
                     </div>
-
-                    <p>I didn't know what I was doing. Put way too much money in. Ultimately I failed.</p>
-
-                    <div class="callout-box highlight">
-                        <p>The nice part about TikTok? You don't have to put nearly any money into it. You can just make money.</p>
-                    </div>
-
-                    <p>Which is the really nice part. There's always upside with it. That's what I love about TikTok whereas Amazon you have to put in a ton of money so it's kind of annoying.</p>
-
-                    <h3>When the Military Stationed Me in San Diego</h3>
-
-                    <p>I'd been building TikTok accounts just out of fun. Not trying to make money. I didn't really see a way to make money with those accounts anyway. Just been building them just for fun.</p>
-
-                    <p>Then I started scrolling on TikTok and I saw so many different people making so much money on this app just doing TikTok Shop affiliate.</p>
-
-                    <p>I was like, I feel like I could do that. Because I have an account that's already built up and the following.</p>
-
-                    <p>I was like I don't know if the followers matter—turns out the followers actually don't really matter—but I ended up building this account up and then I applied for the TikTok Shop affiliate program.</p>
-
-                    <h3>Started Getting Free Samples Left and Right</h3>
-
-                    <p>First product I got was magnesium pills.</p>
-
-                    <p>Got these magnesium pills mailed to my house. Started filming these products really really bad. But I just pumped out a ton of videos of this product and any other products I could get my hands on.</p>
-
-                    <p>When I filmed that product, I posted it. Within the next week I just checked the account out of the blue, looked and I saw I made like 70 or $130 that week.</p>
-
-                    <div class="callout-box">
-                        <p>I was like... off of magnesium pills that I got off of TikTok for free? I was like this is not real. Like there's no way this is happening.</p>
-                    </div>
-
-                    <p>Then I'd been doing this for a week.</p>
                 </div>
 
-                <div class="story-image">
-                    <div class="image-placeholder">
-                        <p>Nick in military uniform or content creation setup</p>
+                <div class="story-visuals">
+                    <div class="story-image-stack">
+                        <div class="story-image main-image">
+                            <div class="image-frame">
+                                <svg class="frame-decoration" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="10" y="10" width="380" height="480" rx="12" fill="url(#imgGradient)" opacity="0.1"/>
+                                    <rect x="20" y="20" width="360" height="460" rx="8" fill="#F7F9FC"/>
+                                    <circle cx="200" cy="200" r="80" fill="#E5E7EB"/>
+                                    <path d="M200 160C210 160 220 170 220 180V200H180V180C180 170 190 160 200 160Z" fill="#9CA3AF"/>
+                                    <circle cx="200" cy="170" r="20" fill="#9CA3AF"/>
+                                    <rect x="40" y="320" width="320" height="12" rx="6" fill="#E5E7EB"/>
+                                    <rect x="40" y="350" width="280" height="12" rx="6" fill="#E5E7EB"/>
+                                    <rect x="40" y="380" width="240" height="12" rx="6" fill="#E5E7EB"/>
+                                    <defs>
+                                        <linearGradient id="imgGradient" x1="200" y1="10" x2="200" y2="490">
+                                            <stop stop-color="#00DED0"/>
+                                            <stop offset="1" stop-color="#00F0FF"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <div class="image-caption">Nick in military uniform or content creation setup</div>
+                            </div>
+                        </div>
+
+                        <div class="floating-stat">
+                            <div class="floating-stat-icon">💰</div>
+                            <div class="floating-stat-text">
+                                <div class="floating-stat-value">$24K+</div>
+                                <div class="floating-stat-label">Last Month</div>
+                            </div>
+                        </div>
+
+                        <div class="floating-stat stat-2">
+                            <div class="floating-stat-icon">📱</div>
+                            <div class="floating-stat-text">
+                                <div class="floating-stat-value">$2M+</div>
+                                <div class="floating-stat-label">Total Sales</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -169,56 +403,105 @@
 
     <!-- SECTION 4: STOP WATCHING (OBJECTIONS) -->
     <section id="objections" class="objections-section">
+        <div class="section-divider top">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L60 10C120 20 240 40 360 46.7C480 53 600 47 720 43.3C840 40 960 40 1080 46.7C1200 53 1320 67 1380 73.3L1440 80V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0V0Z" fill="currentColor"/>
+            </svg>
+        </div>
+
         <div class="container">
-            <h2 class="section-title">Stop Watching People Make Money From the Sidelines</h2>
-            <p class="section-intro">Look, I get it. You've probably been scrolling TikTok seeing people unbox products and make money. You've seen the videos. You know TikTok Shop is blowing up. But you're thinking:</p>
+            <div class="section-header">
+                <div class="section-tag light">
+                    <span>COMMON CONCERNS</span>
+                </div>
+                <h2 class="section-title">Stop Watching People Make Money From the Sidelines</h2>
+                <p class="section-intro">Look, I get it. You've probably been scrolling TikTok seeing people unbox products and make money. You've seen the videos. You know TikTok Shop is blowing up. But you're thinking:</p>
+            </div>
 
             <div class="objections-grid">
                 <div class="objection-card">
-                    <div class="objection-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M24 4L24 44M4 24L44 24" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                    <div class="objection-icon-wrapper">
+                        <svg class="objection-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="24" fill="rgba(0, 222, 208, 0.1)"/>
+                            <path d="M24 16V24M24 28H24.02" stroke="#00DED0" stroke-width="2.5" stroke-linecap="round"/>
                         </svg>
                     </div>
                     <h3 class="objection-title">"I don't have expertise in anything."</h3>
                     <p class="objection-rebuttal">You don't need it. I made my first $900 from a chair. Literally a chair someone sent me for free.</p>
+                    <div class="objection-check">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="9" stroke="#00DED0" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Solved</span>
+                    </div>
                 </div>
 
                 <div class="objection-card">
-                    <div class="objection-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="24" cy="24" r="20" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M16 24L22 30L32 18" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                    <div class="objection-icon-wrapper">
+                        <svg class="objection-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="24" fill="rgba(0, 222, 208, 0.1)"/>
+                            <circle cx="24" cy="20" r="5" stroke="#00DED0" stroke-width="2.5"/>
+                            <path d="M16 34C16 30 19 27 24 27C29 27 32 30 32 34" stroke="#00DED0" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="18" y1="20" x2="30" y2="20" stroke="#00DED0" stroke-width="2.5" stroke-linecap="round"/>
                         </svg>
                     </div>
                     <h3 class="objection-title">"I don't want to show my face."</h3>
                     <p class="objection-rebuttal">You don't have to. Half my students never show their face and they're crushing it.</p>
+                    <div class="objection-check">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="9" stroke="#00DED0" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Solved</span>
+                    </div>
                 </div>
 
                 <div class="objection-card">
-                    <div class="objection-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="8" y="12" width="32" height="24" rx="2" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M24 20V28M20 24H28" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                    <div class="objection-icon-wrapper">
+                        <svg class="objection-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="24" fill="rgba(0, 222, 208, 0.1)"/>
+                            <rect x="16" y="18" width="16" height="14" rx="2" stroke="#00DED0" stroke-width="2.5"/>
+                            <path d="M20 22H28M20 26H26" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
                         </svg>
                     </div>
                     <h3 class="objection-title">"I've never sold anything online before."</h3>
                     <p class="objection-rebuttal">Neither had I 12 months ago. I was working full-time in the military making basically minimum wage with $1,000 in my bank account.</p>
+                    <div class="objection-check">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="9" stroke="#00DED0" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Solved</span>
+                    </div>
                 </div>
 
                 <div class="objection-card">
-                    <div class="objection-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M24 12C16 12 12 18 12 24C12 30 16 36 24 36C32 36 36 30 36 24C36 18 32 12 24 12Z" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="24" cy="24" r="3" fill="#00DED0"/>
+                    <div class="objection-icon-wrapper">
+                        <svg class="objection-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="24" fill="rgba(0, 222, 208, 0.1)"/>
+                            <circle cx="20" cy="22" r="4" stroke="#00DED0" stroke-width="2.5"/>
+                            <circle cx="28" cy="26" r="3" stroke="#00DED0" stroke-width="2"/>
+                            <circle cx="24" cy="32" r="3" stroke="#00DED0" stroke-width="2"/>
                         </svg>
                     </div>
                     <h3 class="objection-title">"I don't have an audience."</h3>
                     <p class="objection-rebuttal">The followers don't matter. I've taught people who started at zero followers and hit $20K in their first 60 days.</p>
+                    <div class="objection-check">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="9" stroke="#00DED0" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Solved</span>
+                    </div>
                 </div>
             </div>
 
             <div class="objection-conclusion">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="2"/>
+                    <path d="M14 20L18 24L26 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
                 <p>The problem isn't you. The problem is you haven't had someone show you the exact step-by-step process that actually works.</p>
             </div>
         </div>
@@ -226,58 +509,131 @@
 
     <!-- SECTION 5: HOW IT WORKS -->
     <section id="how-it-works" class="process-section">
-        <div class="container">
-            <h2 class="section-title">This Is What Happens After You Join</h2>
+        <div class="section-divider top">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 110C120 100 240 80 360 73.3C480 67 600 73 720 76.7C840 80 960 80 1080 73.3C1200 67 1320 53 1380 46.7L1440 40V0H1380C1320 0 1200 0 1080 0C960 0 840 0 720 0C600 0 480 0 360 0C240 0 120 0 60 0H0V120Z" fill="currentColor"/>
+            </svg>
+        </div>
 
-            <div class="process-steps">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>THE SYSTEM</span>
+                </div>
+                <h2 class="section-title">This Is What Happens After You Join</h2>
+            </div>
+
+            <div class="process-flow">
                 <div class="step-card">
-                    <div class="step-badge">1</div>
-                    <div class="step-icon">
+                    <div class="step-number">
+                        <span>01</span>
+                        <svg class="step-decoration" width="100" height="100" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="48" stroke="url(#stepGrad1)" stroke-width="2" opacity="0.2"/>
+                            <circle cx="50" cy="50" r="40" stroke="url(#stepGrad1)" stroke-width="1" opacity="0.1"/>
+                        </svg>
+                    </div>
+                    <div class="step-icon-lg">
                         <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M32 8L52 18V38C52 48 32 56 32 56C32 56 12 48 12 38V18L32 8Z" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <rect width="64" height="64" rx="16" fill="url(#stepGrad1)" opacity="0.1"/>
+                            <path d="M32 16L44 22V38C44 45 32 50 32 50C32 50 20 45 20 38V22L32 16Z" stroke="url(#stepGrad1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M28 32L30 34L36 28" stroke="url(#stepGrad1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="stepGrad1" x1="32" y1="16" x2="32" y2="50">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="step-title">Get Your Account Set Up Fast</h3>
                     <p class="step-description">I'll show you exactly how to set up your TikTok Shop affiliate account the right way. No BS, no confusion, just the exact clicks and steps.</p>
+
+                    <div class="step-connector">
+                        <svg width="120" height="80" viewBox="0 0 120 80" fill="none">
+                            <path d="M0 40 Q 60 -20, 120 40" stroke="url(#connectorGrad)" stroke-width="2" stroke-dasharray="4 4" opacity="0.3"/>
+                            <defs>
+                                <linearGradient id="connectorGrad" x1="0" y1="40" x2="120" y2="40">
+                                    <stop stop-color="#00DED0"/>
+                                    <stop offset="1" stop-color="#00F0FF"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
                 </div>
 
-                <div class="step-arrow">→</div>
-
                 <div class="step-card">
-                    <div class="step-badge">2</div>
-                    <div class="step-icon">
+                    <div class="step-number">
+                        <span>02</span>
+                    </div>
+                    <div class="step-icon-lg">
                         <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="16" y="12" width="32" height="40" rx="4" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M24 24H40M24 32H40M24 40H32" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                            <rect width="64" height="64" rx="16" fill="url(#stepGrad2)" opacity="0.1"/>
+                            <rect x="20" y="18" width="24" height="28" rx="3" stroke="url(#stepGrad2)" stroke-width="2.5"/>
+                            <path d="M26 26H38M26 32H38M26 38H34" stroke="url(#stepGrad2)" stroke-width="2.5" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="stepGrad2" x1="32" y1="18" x2="32" y2="46">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="step-title">Get Free Products Without Begging Brands</h3>
                     <p class="step-description">You'll learn my exact system for getting brands to send you free product samples. I get products mailed to me every single week using this method.</p>
+
+                    <div class="step-connector">
+                        <svg width="120" height="80" viewBox="0 0 120 80" fill="none">
+                            <path d="M0 40 Q 60 -20, 120 40" stroke="url(#connectorGrad)" stroke-width="2" stroke-dasharray="4 4" opacity="0.3"/>
+                        </svg>
+                    </div>
                 </div>
 
-                <div class="step-arrow">→</div>
-
                 <div class="step-card">
-                    <div class="step-badge">3</div>
-                    <div class="step-icon">
+                    <div class="step-number">
+                        <span>03</span>
+                    </div>
+                    <div class="step-icon-lg">
                         <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="8" y="16" width="48" height="32" rx="4" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="32" cy="32" r="8" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="32" cy="32" r="4" fill="#00DED0"/>
+                            <rect width="64" height="64" rx="16" fill="url(#stepGrad3)" opacity="0.1"/>
+                            <rect x="16" y="22" width="32" height="20" rx="3" stroke="url(#stepGrad3)" stroke-width="2.5"/>
+                            <circle cx="32" cy="32" r="5" stroke="url(#stepGrad3)" stroke-width="2.5"/>
+                            <circle cx="32" cy="32" r="2" fill="url(#stepGrad3)"/>
+                            <defs>
+                                <linearGradient id="stepGrad3" x1="32" y1="22" x2="32" y2="42">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="step-title">Film Content That Actually Converts</h3>
                     <p class="step-description">This is where most people mess up. I'll give you my exact filming formulas—the same ones that helped me go from $130 a week to $5,000 a day.</p>
+
+                    <div class="step-connector">
+                        <svg width="120" height="80" viewBox="0 0 120 80" fill="none">
+                            <path d="M0 40 Q 60 -20, 120 40" stroke="url(#connectorGrad)" stroke-width="2" stroke-dasharray="4 4" opacity="0.3"/>
+                        </svg>
+                    </div>
                 </div>
 
-                <div class="step-arrow">→</div>
-
                 <div class="step-card">
-                    <div class="step-badge">4</div>
-                    <div class="step-icon">
+                    <div class="step-number">
+                        <span>04</span>
+                    </div>
+                    <div class="step-icon-lg">
                         <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 44L32 24L42 34L52 24" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M52 24V12M52 24H40" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                            <rect width="64" height="64" rx="16" fill="url(#stepGrad4)" opacity="0.1"/>
+                            <path d="M18 38L28 28L36 36L46 26" stroke="url(#stepGrad4)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M46 26V18M46 26H38" stroke="url(#stepGrad4)" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="28" cy="28" r="2" fill="url(#stepGrad4)"/>
+                            <circle cx="36" cy="36" r="2" fill="url(#stepGrad4)"/>
+                            <circle cx="46" cy="26" r="2" fill="url(#stepGrad4)"/>
+                            <defs>
+                                <linearGradient id="stepGrad4" x1="32" y1="18" x2="32" y2="46">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="step-title">Scale Without Burning Out</h3>
@@ -290,14 +646,38 @@
     <!-- SECTION 6: COURSE MODULES -->
     <section id="modules" class="modules-section">
         <div class="container">
-            <h2 class="section-title">The Complete TikTok Shop Affiliate Formula</h2>
-            <p class="section-subtitle">This is the full recorded program where I walk you through everything step-by-step.</p>
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>FULL CURRICULUM</span>
+                </div>
+                <h2 class="section-title">The Complete TikTok Shop Affiliate Formula</h2>
+                <p class="section-subtitle">This is the full recorded program where I walk you through everything step-by-step.</p>
+            </div>
 
             <div class="modules-list">
-                <div class="module-card">
+                <div class="module-card active">
                     <div class="module-header">
-                        <span class="module-number">MODULE 1</span>
-                        <h3 class="module-title">Foundation & Account Setup</h3>
+                        <div class="module-left">
+                            <div class="module-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="32" height="32" rx="8" fill="url(#modGrad1)" opacity="0.1"/>
+                                    <path d="M16 8L22 11V19C22 22 16 25 16 25C16 25 10 22 10 19V11L16 8Z" stroke="url(#modGrad1)" stroke-width="2"/>
+                                    <defs>
+                                        <linearGradient id="modGrad1" x1="16" y1="8" x2="16" y2="25">
+                                            <stop stop-color="#00F0FF"/>
+                                            <stop offset="1" stop-color="#00DED0"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="module-number">MODULE 1</span>
+                                <h3 class="module-title">Foundation & Account Setup</h3>
+                            </div>
+                        </div>
+                        <svg class="module-toggle" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
                     </div>
                     <div class="module-content">
                         <p class="module-intro">How to get approved for TikTok Shop even if you have a brand new account. The exact requirements and how to hit them fast.</p>
@@ -312,8 +692,27 @@
 
                 <div class="module-card">
                     <div class="module-header">
-                        <span class="module-number">MODULE 2</span>
-                        <h3 class="module-title">Product Selection System</h3>
+                        <div class="module-left">
+                            <div class="module-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="32" height="32" rx="8" fill="url(#modGrad2)" opacity="0.1"/>
+                                    <path d="M16 8L20 14L27 15L22 20L23 27L16 23L9 27L10 20L5 15L12 14L16 8Z" fill="url(#modGrad2)"/>
+                                    <defs>
+                                        <linearGradient id="modGrad2" x1="16" y1="8" x2="16" y2="27">
+                                            <stop stop-color="#00F0FF"/>
+                                            <stop offset="1" stop-color="#00DED0"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="module-number">MODULE 2</span>
+                                <h3 class="module-title">Product Selection System</h3>
+                            </div>
+                        </div>
+                        <svg class="module-toggle" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
                     </div>
                     <div class="module-content">
                         <p class="module-intro">My framework for finding products that actually sell. I'll show you how to spot winners before everyone else jumps on them.</p>
@@ -328,8 +727,28 @@
 
                 <div class="module-card">
                     <div class="module-header">
-                        <span class="module-number">MODULE 3</span>
-                        <h3 class="module-title">Content Creation Blueprint</h3>
+                        <div class="module-left">
+                            <div class="module-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="32" height="32" rx="8" fill="url(#modGrad3)" opacity="0.1"/>
+                                    <rect x="8" y="11" width="16" height="10" rx="2" stroke="url(#modGrad3)" stroke-width="2"/>
+                                    <circle cx="16" cy="16" r="3" stroke="url(#modGrad3)" stroke-width="2"/>
+                                    <defs>
+                                        <linearGradient id="modGrad3" x1="16" y1="11" x2="16" y2="21">
+                                            <stop stop-color="#00F0FF"/>
+                                            <stop offset="1" stop-color="#00DED0"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="module-number">MODULE 3</span>
+                                <h3 class="module-title">Content Creation Blueprint</h3>
+                            </div>
+                        </div>
+                        <svg class="module-toggle" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
                     </div>
                     <div class="module-content">
                         <p class="module-intro">The exact filming formulas I use. What to say in the first 3 seconds. How to structure videos that convert. The hooks that work every single time.</p>
@@ -344,8 +763,28 @@
 
                 <div class="module-card">
                     <div class="module-header">
-                        <span class="module-number">MODULE 4</span>
-                        <h3 class="module-title">Scaling to $10K-$50K/Month</h3>
+                        <div class="module-left">
+                            <div class="module-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="32" height="32" rx="8" fill="url(#modGrad4)" opacity="0.1"/>
+                                    <path d="M9 19L14 14L18 18L23 13" stroke="url(#modGrad4)" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M23 13V9M23 13H19" stroke="url(#modGrad4)" stroke-width="2" stroke-linecap="round"/>
+                                    <defs>
+                                        <linearGradient id="modGrad4" x1="16" y1="9" x2="16" y2="23">
+                                            <stop stop-color="#00F0FF"/>
+                                            <stop offset="1" stop-color="#00DED0"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="module-number">MODULE 4</span>
+                                <h3 class="module-title">Scaling to $10K-$50K/Month</h3>
+                            </div>
+                        </div>
+                        <svg class="module-toggle" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
                     </div>
                     <div class="module-content">
                         <p class="module-intro">Once you're making money, how to multiply it. My exact process for going from side income to replacing your full-time job.</p>
@@ -363,118 +802,222 @@
 
     <!-- SECTION 7: VALUE STACK (BONUSES) -->
     <section id="bonuses" class="bonuses-section">
+        <div class="section-divider top">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L60 10C120 20 240 40 360 46.7C480 53 600 47 720 43.3C840 40 960 40 1080 46.7C1200 53 1320 67 1380 73.3L1440 80V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0V0Z" fill="currentColor"/>
+            </svg>
+        </div>
+
         <div class="container">
-            <h2 class="section-title">But That's Not Everything You're Getting</h2>
-            <p class="section-subtitle">I want to make this a no-brainer for you, so I'm including these bonuses that honestly could be their own courses:</p>
+            <div class="section-header">
+                <div class="section-tag light">
+                    <span>EXCLUSIVE BONUSES</span>
+                </div>
+                <h2 class="section-title">But That's Not Everything You're Getting</h2>
+                <p class="section-subtitle">I want to make this a no-brainer for you, so I'm including these bonuses that honestly could be their own courses:</p>
+            </div>
 
             <div class="bonuses-grid">
                 <div class="bonus-card">
-                    <span class="bonus-badge">BONUS #1</span>
-                    <div class="bonus-icon">
+                    <div class="bonus-ribbon">BONUS #1</div>
+                    <div class="bonus-icon-lg">
                         <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M28 8L48 18V38C48 45 28 52 28 52C28 52 8 45 8 38V18L28 8Z" stroke="#00DED0" stroke-width="2"/>
+                            <rect width="56" height="56" rx="14" fill="rgba(0, 222, 208, 0.1)"/>
+                            <path d="M28 14L38 19V33C38 39 28 42 28 42C28 42 18 39 18 33V19L28 14Z" stroke="url(#bonusGrad1)" stroke-width="2.5"/>
+                            <circle cx="28" cy="28" r="4" fill="url(#bonusGrad1)"/>
+                            <defs>
+                                <linearGradient id="bonusGrad1" x1="28" y1="14" x2="28" y2="42">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
-                    <h3 class="bonus-title">Live Weekly Coaching Calls With Me</h3>
+                    <h3 class="bonus-title">Live Weekly Coaching Calls</h3>
                     <div class="bonus-value">$497/month</div>
-                    <p class="bonus-description">Every single week, you jump on a call with me and the team. You bring your account, your questions, your struggles—and we fix them live. You get real-time feedback on your content, your strategy, everything. This alone has helped people go from stuck at $500/month to $10K+ just from one call.</p>
+                    <p class="bonus-description">Every single week, you jump on a call with me and the team. You bring your account, your questions, your struggles—and we fix them live.</p>
                 </div>
 
                 <div class="bonus-card">
-                    <span class="bonus-badge">BONUS #2</span>
-                    <div class="bonus-icon">
+                    <div class="bonus-ribbon">BONUS #2</div>
+                    <div class="bonus-icon-lg">
                         <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="12" y="16" width="32" height="24" rx="2" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M20 24L24 28L36 20" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                            <rect width="56" height="56" rx="14" fill="rgba(0, 222, 208, 0.1)"/>
+                            <rect x="16" y="19" width="24" height="18" rx="2" stroke="url(#bonusGrad2)" stroke-width="2.5"/>
+                            <path d="M23 27L29 30L23 33V27Z" fill="url(#bonusGrad2)"/>
+                            <defs>
+                                <linearGradient id="bonusGrad2" x1="28" y1="19" x2="28" y2="37">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
-                    <h3 class="bonus-title">The Viral Video Template Library</h3>
+                    <h3 class="bonus-title">Viral Video Template Library</h3>
                     <div class="bonus-value">$297</div>
-                    <p class="bonus-description">I'm giving you my entire swipe file of viral video templates. These are the exact scripts, hooks, and formats that have generated millions in sales for me and my students. Just plug in your product and go.</p>
+                    <p class="bonus-description">My entire swipe file of viral video templates. These are the exact scripts, hooks, and formats that have generated millions in sales.</p>
                 </div>
 
                 <div class="bonus-card">
-                    <span class="bonus-badge">BONUS #3</span>
-                    <div class="bonus-icon">
+                    <div class="bonus-ribbon">BONUS #3</div>
+                    <div class="bonus-icon-lg">
                         <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 28H44M12 28L22 18M12 28L22 38" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                            <rect width="56" height="56" rx="14" fill="rgba(0, 222, 208, 0.1)"/>
+                            <path d="M18 28H38M18 28L25 21M18 28L25 35" stroke="url(#bonusGrad3)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="bonusGrad3" x1="28" y1="21" x2="28" y2="35">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="bonus-title">Brand Outreach Scripts</h3>
                     <div class="bonus-value">$197</div>
-                    <p class="bonus-description">The exact DM templates and email scripts I use to get brands to send me free products and even pay me upfront for content. Some of my students are getting paid $500-$1,000 per video on TOP of affiliate commissions using these scripts.</p>
+                    <p class="bonus-description">The exact DM templates and email scripts I use to get brands to send me free products and even pay me upfront for content.</p>
                 </div>
 
                 <div class="bonus-card">
-                    <span class="bonus-badge">BONUS #4</span>
-                    <div class="bonus-icon">
+                    <div class="bonus-ribbon">BONUS #4</div>
+                    <div class="bonus-icon-lg">
                         <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="20" cy="20" r="8" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="36" cy="28" r="6" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="28" cy="40" r="7" stroke="#00DED0" stroke-width="2"/>
+                            <rect width="56" height="56" rx="14" fill="rgba(0, 222, 208, 0.1)"/>
+                            <circle cx="24" cy="24" r="6" stroke="url(#bonusGrad4)" stroke-width="2.5"/>
+                            <circle cx="34" cy="30" r="4" stroke="url(#bonusGrad4)" stroke-width="2"/>
+                            <circle cx="28" cy="36" r="5" stroke="url(#bonusGrad4)" stroke-width="2"/>
+                            <defs>
+                                <linearGradient id="bonusGrad4" x1="28" y1="18" x2="28" y2="41">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
-                    <h3 class="bonus-title">Access to Private Community</h3>
+                    <h3 class="bonus-title">Private Community Access</h3>
                     <div class="bonus-value">$197/month</div>
-                    <p class="bonus-description">You're joining 400+ people inside our Skool community who are all doing this same thing. Share wins, get feedback, find accountability partners. This is where the real magic happens. People helping people.</p>
+                    <p class="bonus-description">You're joining 400+ people inside our Skool community who are all doing this same thing. This is where the real magic happens.</p>
                 </div>
 
                 <div class="bonus-card">
-                    <span class="bonus-badge">BONUS #5</span>
-                    <div class="bonus-icon">
+                    <div class="bonus-ribbon">BONUS #5</div>
+                    <div class="bonus-icon-lg">
                         <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="12" y="8" width="32" height="40" rx="2" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M20 20H36M20 28H36M20 36H28" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                            <rect width="56" height="56" rx="14" fill="rgba(0, 222, 208, 0.1)"/>
+                            <rect x="16" y="14" width="24" height="28" rx="2" stroke="url(#bonusGrad5)" stroke-width="2.5"/>
+                            <path d="M22 22H34M22 28H34M22 34H28" stroke="url(#bonusGrad5)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="bonusGrad5" x1="28" y1="14" x2="28" y2="42">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="bonus-title">Monthly Content Plans</h3>
                     <div class="bonus-value">$147/month</div>
-                    <p class="bonus-description">Every month I give you the exact content roadmap. How many videos to post. What types. When to go live. Takes all the guesswork out.</p>
+                    <p class="bonus-description">Every month I give you the exact content roadmap. How many videos to post. What types. When to go live.</p>
                 </div>
 
-                <div class="bonus-card">
-                    <span class="bonus-badge">BONUS #6</span>
-                    <div class="bonus-icon">
+                <div class="bonus-card featured">
+                    <div class="bonus-ribbon special">BONUS #6 - ANNUAL ONLY</div>
+                    <div class="bonus-icon-lg">
                         <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M28 12L40 20V36L28 44L16 36V20L28 12Z" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="28" cy="28" r="6" fill="#00DED0"/>
+                            <rect width="56" height="56" rx="14" fill="rgba(255, 27, 107, 0.1)"/>
+                            <path d="M28 16L34 24L44 25L36 33L38 43L28 38L18 43L20 33L12 25L22 24L28 16Z" fill="url(#bonusGrad6)"/>
+                            <defs>
+                                <linearGradient id="bonusGrad6" x1="28" y1="16" x2="28" y2="43">
+                                    <stop stop-color="#FF1B6B"/>
+                                    <stop offset="1" stop-color="#FF6B9D"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
-                    <h3 class="bonus-title">Product Review Access (Annual Members)</h3>
+                    <h3 class="bonus-title">20K Follower Account Access</h3>
                     <div class="bonus-value">$997</div>
-                    <p class="bonus-description">For annual members only: You get access to a personal 20K follower TikTok Shop account. This means you can start promoting products immediately even if you're still building your own following.</p>
+                    <p class="bonus-description">For annual members only: You get access to a personal 20K follower TikTok Shop account. Start promoting products immediately.</p>
                 </div>
             </div>
 
-            <div class="value-summary">
-                <p class="total-value">Total Value: <span class="value-amount">$12,847</span></p>
-                <p class="value-note">Black Friday Price: <span class="reveal-text">[REVEALED BELOW]</span></p>
+            <div class="value-stack">
+                <div class="value-breakdown">
+                    <div class="value-item">
+                        <span class="value-name">TikTok Shop Affiliate Formula Course</span>
+                        <span class="value-price">$2,997</span>
+                    </div>
+                    <div class="value-item">
+                        <span class="value-name">Live Weekly Coaching</span>
+                        <span class="value-price">$497/mo</span>
+                    </div>
+                    <div class="value-item">
+                        <span class="value-name">All Bonuses Combined</span>
+                        <span class="value-price">$1,835</span>
+                    </div>
+                    <div class="value-total">
+                        <span>Total Value:</span>
+                        <span class="total-amount">$12,847</span>
+                    </div>
+                </div>
             </div>
 
-            <a href="#pricing" class="cta-button primary-cta">GIVE ME ACCESS</a>
+            <a href="#pricing" class="cta-button primary-cta">
+                <span>GIVE ME ACCESS</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
         </div>
     </section>
 
     <!-- SECTION 8: GUARANTEE -->
     <section id="guarantee" class="guarantee-section">
+        <div class="section-divider top">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 110C120 100 240 80 360 73.3C480 67 600 73 720 76.7C840 80 960 80 1080 73.3C1200 67 1320 53 1380 46.7L1440 40V0H1380C1320 0 1200 0 1080 0C960 0 840 0 720 0C600 0 480 0 360 0C240 0 120 0 60 0H0V120Z" fill="currentColor"/>
+            </svg>
+        </div>
+
         <div class="container">
             <div class="guarantee-content">
-                <div class="guarantee-badge">
-                    <div class="badge-graphic">
-                        <svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="150" cy="150" r="140" fill="url(#goldGradient)" stroke="#DAA520" stroke-width="4"/>
-                            <path d="M150 50L170 110L230 110L180 150L200 210L150 170L100 210L120 150L70 110L130 110L150 50Z" fill="#FFF" opacity="0.9"/>
-                            <defs>
-                                <linearGradient id="goldGradient" x1="150" y1="10" x2="150" y2="290">
-                                    <stop offset="0%" stop-color="#FFD700"/>
-                                    <stop offset="100%" stop-color="#DAA520"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <div class="badge-text">
-                            <div class="badge-number">10X</div>
-                            <div class="badge-label">GUARANTEE</div>
-                        </div>
+                <div class="guarantee-badge-container">
+                    <svg class="guarantee-badge" width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Outer glow -->
+                        <circle cx="150" cy="150" r="145" fill="url(#glowGradient)" opacity="0.1"/>
+                        <circle cx="150" cy="150" r="140" fill="url(#goldGradient)"/>
+
+                        <!-- Seal edges -->
+                        <path d="M150 10 L165 70 L230 70 L180 110 L200 170 L150 130 L100 170 L120 110 L70 70 L135 70 Z" fill="url(#darkGold)" opacity="0.3"/>
+
+                        <!-- Inner circle -->
+                        <circle cx="150" cy="150" r="110" fill="url(#lightGold)"/>
+                        <circle cx="150" cy="150" r="105" fill="none" stroke="url(#darkGold)" stroke-width="2"/>
+
+                        <!-- Decorative ring -->
+                        <circle cx="150" cy="150" r="90" fill="none" stroke="url(#darkGold)" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+                        <defs>
+                            <linearGradient id="goldGradient" x1="150" y1="10" x2="150" y2="290">
+                                <stop offset="0%" stop-color="#FFD700"/>
+                                <stop offset="50%" stop-color="#FFA500"/>
+                                <stop offset="100%" stop-color="#DAA520"/>
+                            </linearGradient>
+                            <linearGradient id="lightGold" x1="150" y1="40" x2="150" y2="260">
+                                <stop offset="0%" stop-color="#FFF5DC"/>
+                                <stop offset="100%" stop-color="#FFE4B5"/>
+                            </linearGradient>
+                            <linearGradient id="darkGold" x1="150" y1="10" x2="150" y2="290">
+                                <stop offset="0%" stop-color="#B8860B"/>
+                                <stop offset="100%" stop-color="#8B6914"/>
+                            </linearGradient>
+                            <radialGradient id="glowGradient" cx="150" cy="150" r="145">
+                                <stop offset="0%" stop-color="#FFD700" stop-opacity="0.3"/>
+                                <stop offset="100%" stop-color="#FFD700" stop-opacity="0"/>
+                            </radialGradient>
+                        </defs>
+                    </svg>
+
+                    <div class="badge-text-overlay">
+                        <div class="badge-number">10X</div>
+                        <div class="badge-label">GUARANTEE</div>
                     </div>
                 </div>
 
@@ -485,6 +1028,30 @@
                     <p class="guarantee-emphasis">The risk is all on me.</p>
                     <p>Why? Because I've seen this work for single moms, teachers, military members, people with zero business experience. If you show up and do the work, this system works.</p>
                     <p>And if for some reason you're the exception, I'm not going to just leave you hanging. I'll personally help you until you hit that 10x return.</p>
+
+                    <div class="guarantee-features">
+                        <div class="guarantee-feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#00DED0" stroke-width="2"/>
+                                <path d="M8 12L11 15L16 9" stroke="#00DED0" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                            <span>Up to 3 years of support</span>
+                        </div>
+                        <div class="guarantee-feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#00DED0" stroke-width="2"/>
+                                <path d="M8 12L11 15L16 9" stroke="#00DED0" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                            <span>Personal accountability from Nick</span>
+                        </div>
+                        <div class="guarantee-feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#00DED0" stroke-width="2"/>
+                                <path d="M8 12L11 15L16 9" stroke="#00DED0" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                            <span>10x return or we keep working together</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -493,52 +1060,89 @@
     <!-- SECTION 9: WHO THIS IS FOR -->
     <section id="who-its-for" class="avatars-section">
         <div class="container">
-            <h2 class="section-title">This Is Perfect For You If:</h2>
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>IS THIS FOR YOU?</span>
+                </div>
+                <h2 class="section-title">This Is Perfect For You If:</h2>
+            </div>
 
             <div class="avatars-grid">
                 <div class="avatar-card">
-                    <div class="avatar-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="8" y="12" width="32" height="24" rx="2" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M16 20V28M20 16V32M24 18V30M28 16V32M32 20V28" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                    <div class="avatar-icon-bg">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="64" height="64" rx="16" fill="url(#avatarGrad1)" opacity="0.1"/>
+                            <rect x="16" y="20" width="32" height="24" rx="3" stroke="url(#avatarGrad1)" stroke-width="2.5"/>
+                            <path d="M22 28V36M26 24V40M30 26V38M34 24V40M38 28V36" stroke="url(#avatarGrad1)" stroke-width="2.5" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="avatarGrad1" x1="32" y1="20" x2="32" y2="44">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="avatar-title">You're working a 9-5 and want a way out</h3>
                     <p class="avatar-description">Most of my students are still working full-time when they start. This is designed to work around your schedule.</p>
+                    <div class="avatar-check">✓ Part-time friendly</div>
                 </div>
 
                 <div class="avatar-card">
-                    <div class="avatar-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="8" y="12" width="32" height="24" rx="2" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="24" cy="24" r="6" stroke="#00DED0" stroke-width="2"/>
-                            <circle cx="24" cy="24" r="3" fill="#00DED0"/>
+                    <div class="avatar-icon-bg">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="64" height="64" rx="16" fill="url(#avatarGrad2)" opacity="0.1"/>
+                            <rect x="14" y="20" width="36" height="24" rx="3" stroke="url(#avatarGrad2)" stroke-width="2.5"/>
+                            <circle cx="32" cy="32" r="6" stroke="url(#avatarGrad2)" stroke-width="2.5"/>
+                            <circle cx="32" cy="32" r="2.5" fill="url(#avatarGrad2)"/>
+                            <defs>
+                                <linearGradient id="avatarGrad2" x1="32" y1="20" x2="32" y2="44">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="avatar-title">You're a creator who wants to actually monetize</h3>
                     <p class="avatar-description">If you're already making content but not making real money from it, this is the missing piece.</p>
+                    <div class="avatar-check">✓ Creator-friendly</div>
                 </div>
 
                 <div class="avatar-card">
-                    <div class="avatar-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M24 8L38 16V32L24 40L10 32V16L24 8Z" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M16 20L24 24L32 20" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                    <div class="avatar-icon-bg">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="64" height="64" rx="16" fill="url(#avatarGrad3)" opacity="0.1"/>
+                            <path d="M32 14L42 22V38L32 46L22 38V22L32 14Z" stroke="url(#avatarGrad3)" stroke-width="2.5"/>
+                            <path d="M26 28L32 32L38 28" stroke="url(#avatarGrad3)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="avatarGrad3" x1="32" y1="14" x2="32" y2="46">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="avatar-title">You want a business without inventory</h3>
-                    <p class="avatar-description">This isn't Amazon FBA where you're dropping $10K on inventory and hoping it sells. You literally get free products from brands.</p>
+                    <p class="avatar-description">This isn't Amazon FBA where you're dropping $10K on inventory. You literally get free products from brands.</p>
+                    <div class="avatar-check">✓ Zero inventory cost</div>
                 </div>
 
                 <div class="avatar-card">
-                    <div class="avatar-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="24" cy="24" r="16" stroke="#00DED0" stroke-width="2"/>
-                            <path d="M18 24L22 28L30 20" stroke="#00DED0" stroke-width="2" stroke-linecap="round"/>
+                    <div class="avatar-icon-bg">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="64" height="64" rx="16" fill="url(#avatarGrad4)" opacity="0.1"/>
+                            <circle cx="32" cy="32" r="16" stroke="url(#avatarGrad4)" stroke-width="2.5"/>
+                            <path d="M26 32L30 36L38 28" stroke="url(#avatarGrad4)" stroke-width="2.5" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="avatarGrad4" x1="32" y1="16" x2="32" y2="48">
+                                    <stop stop-color="#00F0FF"/>
+                                    <stop offset="1" stop-color="#00DED0"/>
+                                </linearGradient>
+                            </defs>
                         </svg>
                     </div>
                     <h3 class="avatar-title">You're willing to post consistently for 60-90 days</h3>
-                    <p class="avatar-description">I'm not going to lie to you—you need to show up and do the work. But if you can commit to 60-90 days of consistent posting, the results show up.</p>
+                    <p class="avatar-description">I'm not going to lie to you—you need to show up and do the work. But if you can commit to consistent posting, the results show up.</p>
+                    <div class="avatar-check">✓ Commitment required</div>
                 </div>
             </div>
         </div>
@@ -546,18 +1150,33 @@
 
     <!-- SECTION 10: FINAL STACK & PRICING -->
     <section id="pricing" class="pricing-section">
+        <div class="section-divider top">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L60 10C120 20 240 40 360 46.7C480 53 600 47 720 43.3C840 40 960 40 1080 46.7C1200 53 1320 67 1380 73.3L1440 80V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0V0Z" fill="currentColor"/>
+            </svg>
+        </div>
+
         <div class="container">
             <div class="pricing-urgency">
-                <p class="urgency-text">This offer closes in:</p>
+                <div class="urgency-badge">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2"/>
+                        <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>LIMITED TIME OFFER</span>
+                </div>
+                <p class="urgency-text">This Black Friday offer closes in:</p>
                 <div id="countdown" class="countdown-timer">
                     <div class="countdown-item">
                         <span class="countdown-number" id="hours">72</span>
                         <span class="countdown-label">Hours</span>
                     </div>
+                    <div class="countdown-separator">:</div>
                     <div class="countdown-item">
                         <span class="countdown-number" id="minutes">00</span>
                         <span class="countdown-label">Minutes</span>
                     </div>
+                    <div class="countdown-separator">:</div>
                     <div class="countdown-item">
                         <span class="countdown-number" id="seconds">00</span>
                         <span class="countdown-label">Seconds</span>
@@ -565,59 +1184,172 @@
                 </div>
             </div>
 
-            <div class="pricing-card">
-                <h2 class="pricing-title">Here's Everything You Get Today:</h2>
-
-                <ul class="pricing-checklist">
-                    <li>Complete TikTok Shop Affiliate Formula Course</li>
-                    <li>Weekly Live Coaching Calls (2x per week)</li>
-                    <li>Viral Video Template Library</li>
-                    <li>Brand Outreach Scripts</li>
-                    <li>Private Community Access (400+ members)</li>
-                    <li>Monthly Content Plans</li>
-                    <li class="annual-only">BONUS: 20K Follower Account Access (Annual Only)</li>
-                    <li class="annual-only">BONUS: 1-on-1 Strategy Call With Nick (Annual Only)</li>
-                </ul>
-
-                <div class="pricing-value">
-                    <p class="value-label">Total Value:</p>
-                    <p class="value-strikethrough">$12,847</p>
-                </div>
-
-                <div class="pricing-options">
-                    <div class="price-option">
-                        <div class="price-label">Monthly</div>
-                        <div class="price-amount">$497</div>
-                        <p class="price-note">Cancel anytime</p>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-plan">Monthly</h3>
+                        <div class="pricing-amount">
+                            <span class="pricing-currency">$</span>
+                            <span class="pricing-number">497</span>
+                            <span class="pricing-period">/month</span>
+                        </div>
+                        <p class="pricing-note">Cancel anytime</p>
                     </div>
 
-                    <div class="price-divider">OR</div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(0, 222, 208, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Complete TikTok Shop Affiliate Formula</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(0, 222, 208, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Weekly Live Coaching (2x per week)</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(0, 222, 208, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Viral Video Template Library</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(0, 222, 208, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Brand Outreach Scripts</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(0, 222, 208, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Private Community Access</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(0, 222, 208, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Monthly Content Plans</span>
+                        </li>
+                    </ul>
 
-                    <div class="price-option featured">
-                        <div class="best-value-badge">BEST VALUE</div>
-                        <div class="price-label">Annual</div>
-                        <div class="price-amount">$1,497</div>
-                        <p class="price-note">Includes bonus account + 1-on-1 call</p>
-                    </div>
+                    <a href="#" class="pricing-cta">
+                        <span>START MONTHLY</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
                 </div>
 
-                <a href="#" class="cta-button primary-cta large">GIVE ME ACCESS - BLACK FRIDAY ONLY</a>
+                <div class="pricing-card featured">
+                    <div class="best-deal-badge">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 1L10 6L15 7L11 11L12 16L8 13L4 16L5 11L1 7L6 6L8 1Z" fill="currentColor"/>
+                        </svg>
+                        <span>BEST VALUE - SAVE $4,500</span>
+                    </div>
 
-                <p class="pricing-disclaimer">Backed by our 10x Guarantee - if you don't 10x your investment in 12 months, I'll work with you until you do (up to 3 years).</p>
+                    <div class="pricing-header">
+                        <h3 class="pricing-plan">Annual</h3>
+                        <div class="pricing-amount">
+                            <span class="pricing-currency">$</span>
+                            <span class="pricing-number">1,497</span>
+                            <span class="pricing-period">/year</span>
+                        </div>
+                        <p class="pricing-note">One-time payment</p>
+                    </div>
+
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(0, 222, 208, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#00DED0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Everything in Monthly, PLUS:</span>
+                        </li>
+                        <li class="highlight">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(255, 27, 107, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#FF1B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>20K Follower Account Access ($997 value)</span>
+                        </li>
+                        <li class="highlight">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(255, 27, 107, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#FF1B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>1-on-1 Strategy Call with Nick</span>
+                        </li>
+                        <li class="highlight">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(255, 27, 107, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#FF1B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Priority Support (24-hour response)</span>
+                        </li>
+                        <li class="highlight">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="10" cy="10" r="9" fill="rgba(255, 27, 107, 0.1)"/>
+                                <path d="M6 10L9 13L14 8" stroke="#FF1B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Save $4,500 vs monthly</span>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="pricing-cta">
+                        <span>GET ANNUAL ACCESS</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pricing-guarantee">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="24" cy="24" r="23" fill="rgba(255, 215, 0, 0.1)"/>
+                    <path d="M24 8L32 14V28C32 34 24 38 24 38C24 38 16 34 16 28V14L24 8Z" stroke="#FFD700" stroke-width="2.5"/>
+                    <path d="M20 24L22 26L28 20" stroke="#FFD700" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <p>Backed by our <strong>10x Guarantee</strong> — if you don't 10x your investment in 12 months, I'll work with you until you do (up to 3 years).</p>
             </div>
         </div>
     </section>
 
     <!-- SECTION 11: FAQ -->
     <section id="faq" class="faq-section">
+        <div class="section-divider top">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 110C120 100 240 80 360 73.3C480 67 600 73 720 76.7C840 80 960 80 1080 73.3C1200 67 1320 53 1380 46.7L1440 40V0H1380C1320 0 1200 0 1080 0C960 0 840 0 720 0C600 0 480 0 360 0C240 0 120 0 60 0H0V120Z" fill="currentColor"/>
+            </svg>
+        </div>
+
         <div class="container">
-            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="section-header">
+                <div class="section-tag">
+                    <span>QUESTIONS?</span>
+                </div>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
 
             <div class="faq-list">
                 <div class="faq-item">
                     <div class="faq-question">
                         <h3>What is this exactly?</h3>
-                        <span class="faq-icon">+</span>
+                        <div class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
                     </div>
                     <div class="faq-answer">
                         <p>It's my complete system for making money with TikTok Shop affiliate. You get the course, weekly coaching, templates, community—everything you need.</p>
@@ -627,7 +1359,11 @@
                 <div class="faq-item">
                     <div class="faq-question">
                         <h3>I'm not an expert in anything. How can I create content?</h3>
-                        <span class="faq-icon">+</span>
+                        <div class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
                     </div>
                     <div class="faq-answer">
                         <p>You don't need to be an expert. You're just showing products. I'll give you the exact scripts and formulas.</p>
@@ -637,7 +1373,11 @@
                 <div class="faq-item">
                     <div class="faq-question">
                         <h3>What tools do I need?</h3>
-                        <span class="faq-icon">+</span>
+                        <div class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
                     </div>
                     <div class="faq-answer">
                         <p>Just your phone and a TikTok account. That's it.</p>
@@ -647,7 +1387,11 @@
                 <div class="faq-item">
                     <div class="faq-question">
                         <h3>I'm shy/don't want to show my face.</h3>
-                        <span class="faq-icon">+</span>
+                        <div class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
                     </div>
                     <div class="faq-answer">
                         <p>Totally fine. I'll show you how to create content without ever being on camera.</p>
@@ -657,7 +1401,11 @@
                 <div class="faq-item">
                     <div class="faq-question">
                         <h3>Can I get a refund if I'm not satisfied?</h3>
-                        <span class="faq-icon">+</span>
+                        <div class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
                     </div>
                     <div class="faq-answer">
                         <p>Honestly, no traditional refund—but you get something better: my 10x guarantee. If you don't 10x your investment in 12 months, I'll work with you until you do.</p>
@@ -667,7 +1415,11 @@
                 <div class="faq-item">
                     <div class="faq-question">
                         <h3>What's the catch?</h3>
-                        <span class="faq-icon">+</span>
+                        <div class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
                     </div>
                     <div class="faq-answer">
                         <p>No catch. You just need to actually do the work. Show up, post content, follow the system.</p>
@@ -677,7 +1429,11 @@
                 <div class="faq-item">
                     <div class="faq-question">
                         <h3>How long until I make money?</h3>
-                        <span class="faq-icon">+</span>
+                        <div class="faq-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
                     </div>
                     <div class="faq-answer">
                         <p>Some people make their first commission in week 1. Most people see consistent income by month 2-3. It depends on how much you post and how well you follow the system.</p>
@@ -690,17 +1446,62 @@
     <!-- FINAL CTA -->
     <section class="final-cta-section">
         <div class="container">
-            <h2 class="final-cta-headline">Ready to Start Building Your TikTok Shop Business?</h2>
-            <p class="final-cta-subtext">Join 400+ students who are building real income with TikTok Shop</p>
-            <a href="#pricing" class="cta-button primary-cta large">GIVE ME ACCESS - BLACK FRIDAY PRICE</a>
+            <div class="final-cta-content">
+                <h2 class="final-cta-headline">Ready to Start Building Your TikTok Shop Business?</h2>
+                <p class="final-cta-subtext">Join 400+ students who are building real income with TikTok Shop</p>
+                <a href="#pricing" class="cta-button primary-cta large">
+                    <span>GIVE ME ACCESS - BLACK FRIDAY PRICE</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+
+                <div class="final-trust-items">
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>10x Guarantee</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>400+ Active Students</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 10L9 13L14 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>$21M+ in Sales</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Nick Fowler. All rights reserved.</p>
-            <p class="footer-disclaimer">Results not typical. Individual results may vary.</p>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Nick Fowler</h3>
+                    <p>TikTok Shop Affiliate Expert</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#social-proof">Results</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nick Fowler. All rights reserved.</p>
+                <p class="footer-disclaimer">Results not typical. Individual results may vary. Earnings disclaimer: The income claims represent the results of a specific individual, not the average customer. Your results will vary and depend on many factors.</p>
+            </div>
         </div>
     </footer>
 
